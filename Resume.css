@@ -1,0 +1,56 @@
+/* <strong style="display: flex; justify-content: space-between:">
+<p>Columbus, OH  43206</p><p>|</p> <p>ajohnson53169@icloud.com</p>|<p> <p>www.linkedin.com/annamjohnson</p>
+<p>|</p> <p>614-394-3566</p>
+</Strong> */
+
+body {
+    flex-wrap: wrap;
+}
+h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.top-info {
+    text-align: center;
+    /* display: flex; */
+    /* flex-direction: row; */
+    /* justify-content: space-between; */
+}
+
+.basic-info {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    font-weight: 200;
+}
+
+.summary {
+    display: flex; 
+    justify-content: space-evenly;
+    font-size: 12;
+}
+
+
+.work-history {
+    color: rgb(6, 0, 11);
+}
+
+h4 {
+    color: rgb(14, 1, 1);
+    font-size: 12;
+}
+
+.points {
+    display: flex; 
+    /* justify-content: space-evenly; */
+    flex-wrap: wrap;
+    
+
+}
+
+/* p {
+     text-align: justify;
+    height: fit-content;
+    width: fit-content;
+} */
